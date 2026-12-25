@@ -4,21 +4,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NEXUS AI</title>
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #000;
-      color: #ff2a2a;
-      font-family: system-ui, sans-serif;
-      letter-spacing: 4px;
-    }
-  </style>
+  <link rel="stylesheet" href="css/tema.css">
 </head>
 <body>
-  <h1>NEXUS AI</h1>
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">NEXUS AI</div>
+      <nav>
+        <button class="ativo">Painel</button>
+        <button>Conexões</button>
+        <button>Memória</button>
+        <button>Configurações</button>
+      </nav>
+      <div class="status">● Online</div>
+    </aside>
+
+    <main class="conteudo">
+      <header>
+        <h1>Bem-vindo de volta!</h1>
+        <p>Aqui está o resumo do seu uso no NEXUS AI.</p>
+      </header>
+
+      <section class="cards">
+        <div class="card"><span>Total de conversas</span><strong>0</strong></div>
+        <div class="card"><span>Tempo de uso</span><strong>0 min</strong></div>
+        <div class="card"><span>Ações realizadas</span><strong>0</strong></div>
+        <div class="card"><span>Integrações</span><strong id="qtd-integracoes">0</strong></div>
+      </section>
+
+      <section class="painel">
+        <h2>Integrações</h2>
+        <div class="integracoes" id="lista-integracoes"></div>
+      </section>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
 </body>
 </html>
